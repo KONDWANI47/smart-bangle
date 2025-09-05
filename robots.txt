@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Disallow: /profiles.html
+Disallow: /register.html
+Disallow: /success.html
+
+Sitemap: https://www.techstylehub.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /

@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Tech Accessories & Smart Wearables - TechStyle Hub</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Discover our premium collection of smart tech accessories including smart bangles, tech bracelets, smart watches, and wireless accessories. Shop innovative wearable technology that blends style with functionality.">
+    <meta name="keywords" content="smart accessories, tech fashion, smart bangles, tech bracelets, smart watches, wireless accessories, wearable technology, health tracking, fitness trackers, Malawi technology, innovative tech, smart jewelry, tech wearables, premium accessories">
+    <meta name="author" content="TechStyle Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#4A90E2">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="Premium Tech Accessories & Smart Wearables - TechStyle Hub">
+    <meta property="og:description" content="Discover our premium collection of smart tech accessories including smart bangles, tech bracelets, smart watches, and wireless accessories. Shop innovative wearable technology that blends style with functionality.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.techstylehub.com/products.html">
+    <meta property="og:image" content="https://www.techstylehub.com/logo.jpg">
+    <meta property="og:image:alt" content="TechStyle Hub Products">
+    <meta property="og:site_name" content="TechStyle Hub">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Premium Tech Accessories & Smart Wearables - TechStyle Hub">
+    <meta name="twitter:description" content="Discover our premium collection of smart tech accessories including smart bangles, tech bracelets, smart watches, and wireless accessories. Shop innovative wearable technology that blends style with functionality.">
+    <meta name="twitter:image" content="https://www.techstylehub.com/logo.jpg">
+    <meta name="twitter:image:alt" content="TechStyle Hub Products">
+    <meta name="twitter:site" content="@TechStyleHub">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.techstylehub.com/products.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="logo.jpg">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Stripe.js for payment processing -->
+    <script src="https://js.stripe.com/v3/"></script>
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Premium Tech Accessories & Smart Wearables - TechStyle Hub",
+      "description": "Discover our premium collection of smart tech accessories including smart bangles, tech bracelets, smart watches, and wireless accessories",
+      "url": "https://www.techstylehub.com/products.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechStyle Hub",
+        "url": "https://www.techstylehub.com",
+        "logo": "https://www.techstylehub.com/logo.jpg",
+        "description": "Where technology meets fashion. We provide innovative tech accessories that blend style with functionality."
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": "TechStyle Hub Products",
+        "itemListElement": [
+          {
+            "@type": "Product",
+            "name": "Smart Bangle Pro",
+            "description": "Premium health tracking with elegant design",
+            "image": "https://www.techstylehub.com/bangle 1.jpg",
+            "offers": {
+              "@type": "Offer",
+              "price": "20000",
+              "priceCurrency": "MWK",
+              "availability": "https://schema.org/InStock"
+            }
+          },
+          {
+            "@type": "Product",
+            "name": "Tech Bracelet Elite",
+            "description": "Advanced fitness tracking with style",
+            "image": "https://www.techstylehub.com/bracets.jpg",
+            "offers": {
+              "@type": "Offer",
+              "price": "20000",
+              "priceCurrency": "MWK",
+              "availability": "https://schema.org/InStock"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.jpg" alt="TechStyle Hub Logo">
+        </div>
+        <div class="nav-content">
+            <!-- Search Icon -->
+            <button class="search-toggle" aria-label="Toggle search">
+                <i class="fas fa-search"></i>
+            </button>
+            <!-- Search Form -->
+            <form class="search-form">
+                <input type="text" class="search-input" placeholder="Search products, services, pages...">
+                <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
+            </form>
+            
+            <div class="nav-links">
+                <a href="main.html">Home</a>
+                <a href="#products" class="active">Products</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="blog.html">Blog</a>
+                <!-- Dropdown for auth link -->
+                <div class="auth-dropdown">
+                    <a href="register.html" id="authLink">Logout</a>
+                    <div class="dropdown-content">
+                        <a href="profiles.html">Profiles</a>
+                        <a href="register.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart icon -->
+            <a href="#" id="cart-icon" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="typewriter">Our Premium Products</h1>
+                <p class="typewriter">Discover our collection of <br>innovative tech accessories</p>
+                <a href="#products" class="hero-btn">Shop Now</a>
+            </div>
+            <div class="hero-images">
+                <img src="logo.jpg" alt="Smart Bangle" class="moving-image">
+                <img src="logo.jpg" alt="Tech Bracelet" class="moving-image">
+                <img src="logo.jpg" alt="Smart Accessories" class="moving-image">
+                <img src="logo.jpg" alt="Wireless Accessories" class="moving-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Filter -->
+    <section class="product-categories">
+        <div class="categories-container">
+            <h2>Product Categories</h2>
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="bangles">Bangles</button>
+                <button class="category-btn" data-category="bracelets">Bracelets</button>
+                <button class="category-btn" data-category="watches">Watches</button>
+                <button class="category-btn" data-category="accessories">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <h2>Tech & Style Products</h2>
+        <div class="products-grid">
+            <div class="product-card" data-product-id="1" data-category="bangles">
+                <img src="bangle 1.jpg" alt="Smart Bangle">
+                <h3>Smart Bangle Pro</h3>
+                <p>Premium health tracking with elegant design</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-heart"></i>
+                        <span>Heart Rate Monitor</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-battery-full"></i>
+                        <span>7-Day Battery</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-tint"></i>
+                        <span>Water Resistant</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(24 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="1" data-product-name="Smart Bangle Pro" data-product-price="20000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="2" data-category="bracelets">
+                <img src="bracets.jpg" alt="Tech Bracelet">
+                <h3>Tech Bracelet Elite</h3>
+                <p>Advanced fitness tracking with style</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-running"></i>
+                        <span>Activity Tracking</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-bluetooth"></i>
+                        <span>Bluetooth Sync</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Smart Notifications</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★☆</span>
+                    <span class="review-count">(18 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="2" data-product-name="Tech Bracelet Elite" data-product-price="20000">Buy Now</button>
+            </div>
+
+            <div class="product-card" data-product-id="3" data-category="accessories">
+                <img src="ora.jpg" alt="Smart Accessories">
+                <h3>Smart Accessories Pack</h3>
+                <p>Complete tech accessory collection</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-headphones"></i>
+                        <span>Wireless Earbuds</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-charging-station"></i>
+                        <span>Fast Charging</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>Multi-Device Sync</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(32 reviews)</span>
+                </div>
+                <div class="price">K78,000.00</div>
+                <button class="buy-btn" data-product-id="3" data-product-name="Smart Accessories Pack" data-product-price="78000">Buy Now</button>
+            </div>
+
+            <div class="product-card" data-product-id="4" data-category="accessories">
+                <img src="wireless.jpg" alt="Wireless Accessories">
+                <h3>Wireless Accessories</h3>
+                <p>Complete wireless accessory collection</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-wifi"></i>
+                        <span>Wi-Fi Enabled</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-volume-up"></i>
+                        <span>Noise Cancellation</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-microphone"></i>
+                        <span>Voice Assistant</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(32 reviews)</span>
+                </div>
+                <div class="price">K78,000.00</div>
+                <button class="buy-btn" data-product-id="4" data-product-name="Wireless Accessories" data-product-price="78000">Buy Now</button>
+            </div>
+
+            <div class="product-card" data-product-id="5" data-category="accessories">
+                <img src="blacets.jpg" alt="Smart Accessories">
+                <h3>Smart Accessories Pack</h3>
+                <p>Complete tech accessory collection</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-plug"></i>
+                        <span>Universal Compatibility</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure Encryption</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-cloud"></i>
+                        <span>Cloud Backup</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(32 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="5" data-product-name="Smart Accessories Pack" data-product-price="20000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="6" data-category="bangles">
+                <img src="bangle 1.jpg" alt="Premium Bangle">
+                <h3>Premium Bangle Gold</h3>
+                <p>Luxury smart accessory with gold finish</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-gem"></i>
+                        <span>18K Gold Plating</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-gem"></i>
+                        <span>Precious Stones</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-crown"></i>
+                        <span>Luxury Packaging</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★☆</span>
+                    <span class="review-count">(15 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="6" data-product-name="Premium Bangle Gold" data-product-price="20000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="7" data-category="bracelets">
+                <img src="bracets.jpg" alt="Sport Bracelet">
+                <h3>Sport Bracelet Pro</h3>
+                <p>Professional fitness tracking bracelet</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-dumbbell"></i>
+                        <span>Sport Mode</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-route"></i>
+                        <span>GPS Tracking</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-medal"></i>
+                        <span>Performance Analytics</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(28 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="7" data-product-name="Sport Bracelet Pro" data-product-price="20000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="8" data-category="watches">
+                <img src="blacets.jpg" alt="Smart Watch">
+                <h3>Smart Watch Elite</h3>
+                <p>Premium smartwatch with advanced features</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-clock"></i>
+                        <span>Precision Timekeeping</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Location Services</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-comments"></i>
+                        <span>Messaging Support</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★☆</span>
+                    <span class="review-count">(21 reviews)</span>
+                </div>
+                <div class="price">K30,000.00</div>
+                <button class="buy-btn" data-product-id="8" data-product-name="Smart Watch Elite" data-product-price="30000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="9" data-category="bangles">
+                <img src="bangle 1.jpg" alt="Classic Bangle">
+                <h3>Classic Bangle</h3>
+                <p>Timeless design with modern tech</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-infinity"></i>
+                        <span>Classic Design</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-recycle"></i>
+                        <span>Eco-Friendly Materials</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-sync"></i>
+                        <span>Software Updates</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(19 reviews)</span>
+                </div>
+                <div class="price">K25,000.00</div>
+                <button class="buy-btn" data-product-id="9" data-product-name="Classic Bangle" data-product-price="25000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="10" data-category="bracelets">
+                <img src="bracets.jpg" alt="Fashion Bracelet">
+                <h3>Fashion Bracelet</h3>
+                <p>Stylish tech accessory for everyday wear</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-palette"></i>
+                        <span>Customizable Colors</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-theater-masks"></i>
+                        <span>Multiple Styles</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-ring"></i>
+                        <span>Interchangeable Bands</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★☆</span>
+                    <span class="review-count">(25 reviews)</span>
+                </div>
+                <div class="price">K20,000.00</div>
+                <button class="buy-btn" data-product-id="10" data-product-name="Fashion Bracelet" data-product-price="20000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="11" data-category="accessories">
+                <img src="blacets.jpg" alt="Smart Collection">
+                <h3>Smart Collection</h3>
+                <p>Complete set of smart accessories</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-box-open"></i>
+                        <span>Complete Set</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-gift"></i>
+                        <span>Premium Packaging</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-percentage"></i>
+                        <span>Value Bundle</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(30 reviews)</span>
+                </div>
+                <div class="price">K30,000.00</div>
+                <button class="buy-btn" data-product-id="11" data-product-name="Smart Collection" data-product-price="30000">Buy Now</button>
+            </div>
+            <div class="product-card" data-product-id="12" data-category="bangles">
+                <img src="bangle 1.jpg" alt="Limited Edition Bangle">
+                <h3>Limited Edition Bangle</h3>
+                <p>Exclusive design with premium features</p>
+                <div class="product-specs">
+                    <div class="spec">
+                        <i class="fas fa-star"></i>
+                        <span>Exclusive Design</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-certificate"></i>
+                        <span>Certificate of Authenticity</span>
+                    </div>
+                    <div class="spec">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Personalization Service</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="review-count">(22 reviews)</span>
+                </div>
+                <div class="price">K20, 000:00</div>
+                <button class="buy-btn" data-product-id="12" data-product-name="Limited Edition Bangle" data-product-price="20000">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bundles Section -->
+    <section class="bundles-section" id="bundle">
+        <h2>Special Bundles</h2>
+        <div class="bundles-grid">
+            <div class="bundle-card">
+                <img src="ora.jpg" alt="Tech & Style Bundle">
+                <h3>Tech & Style Bundle</h3>
+                <p>Complete your look with our premium tech accessories</p>
+                <div class="bundle-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Free Shipping</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-gift"></i>
+                        <span>Free Gift Box</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-wrench"></i>
+                        <span>Free Setup</span>
+                    </div>
+                </div>
+                <div class="price">K78,000.00<span class="original-price">K80,000.00</span></div>
+                <button class="buy-btn" data-product-id="13" data-product-name="Tech & Style Bundle" data-product-price="78000">Buy Now</button>
+            </div>
+            <div class="bundle-card">
+                <img src="oral.jpg" alt="Smart Fashion Pack">
+                <h3>Smart Fashion Pack</h3>
+                <p>Perfect combination of style and technology</p>
+                <div class="bundle-features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Extended Warranty</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-headset"></i>
+                        <span>Priority Support</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-sync"></i>
+                        <span>Free Updates</span>
+                    </div>
+                </div>
+                <div class="price">K75,000.00<span class="original-price">K80,000.00</span></div>
+                <button class="buy-btn" data-product-id="14" data-product-name="Smart Fashion Pack" data-product-price="75000">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+
+
+        <!-- Product Review Modal -->
+    <div id="reviewModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="product-details">
+                <img id="modalProductImage" src="" alt="Product Image">
+                <h2 id="modalProductName"></h2>
+                <p id="modalProductDescription"></p>
+            </div>
+            <div class="reviews-section">
+                <h3>Customer Reviews</h3>
+                <div id="reviewsList"></div>
+                <div class="add-review">
+                    <h4>Write a Review</h4>
+                    <div class="rating-input">
+                        <span class="star" data-rating="1">★</span>
+                        <span class="star" data-rating="2">★</span>
+                        <span class="star" data-rating="3">★</span>
+                        <span class="star" data-rating="4">★</span>
+                        <span class="star" data-rating="5">★</span>
+                    </div>
+                    <textarea id="reviewText" placeholder="Write your review here..."></textarea>
+                    <button id="submitReview" class="buy-btn">Submit Review</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Search Results Modal -->
+    <div id="searchModal" class="modal search-modal">
+        <div class="modal-content search-modal-content">
+            <span class="close-modal close-search-modal">&times;</span>
+            <h2>Search Results</h2>
+            <div class="search-results">
+                <!-- Search results will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="testimonials-container">
+            <h2>What Our Customers Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p class="testimonial-text">"The Smart Bangle Pro has completely transformed how I track my health. The design is elegant and the features are amazing!"</p>
+                    <div class="testimonial-author">
+                        <img src="bac.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">★★★★★</span>
+                    </div>
+                    <p class="testimonial-text">"I purchased the Tech & Style Bundle and I'm impressed with the quality and functionality. Excellent customer service too!"</p>
+                    <div class="testimonial-author">
+                        <img src="balck2.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">★★★★☆</span>
+                    </div>
+                    <p class="testimonial-text">"The Sport Bracelet Pro is perfect for my daily workouts. Accurate tracking and durable build quality. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="bangle 1.jpg" alt="Customer">
+                        <div class="author-info">
+                            <h4>Emma Williams</h4>
+                            <p>Verified Customer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TechStyle Hub</h4>
+                <p>Your premier destination for innovative tech accessories and fashion-forward designs. We combine cutting-edge technology with stylish aesthetics to create unique wearable solutions.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li>Smart Device Integration</li>
+                    <li>Style Consultation</li>
+                    <li>Technical Support</li>
+                    <li>Warranty & Protection</li>
+                    <li>Custom Solutions</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Area 25, Lilongwe, Malawi</li>
+                    <li><i class="fas fa-phone"></i> +265-992-260-985</li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:cupicsart@gmail.com">cupicsart@gmail.com</a></li>
+                    <li><i class="fas fa-clock"></i> Mon-Fri: 07:30 AM - 17:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 TechStyle Hub. All rights reserved. designed by <span>kondwani</span></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Search Results Modal -->
+    <div id="searchModal" class="modal search-modal">
+        <div class="modal-content search-modal-content">
+            <span class="close-modal close-search-modal">&times;</span>
+            <h2>Search Results</h2>
+            <div class="search-results">
+                <!-- Search results will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal cart-modal">
+        <div class="modal-content cart-content">
+            <span class="close-modal" id="closeCart">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div id="cartItems" class="cart-items">
+                <!-- Cart items will be added here dynamically -->
+                <p id="emptyCartMessage">Your cart is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <div class="cart-total">
+                    <strong>Total: <span id="cartTotal">MK0.00</span></strong>
+                </div>
+                <button id="checkoutBtn" class="buy-btn">Proceed to Payment</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="productsPaymentModal" class="modal payment-modal">
+        <div class="modal-content payment-content">
+            <span class="close-modal" id="closeProductsPayment">&times;</span>
+            <h2>Complete Your Purchase</h2>
+            <div class="payment-details">
+                <h3>Order Summary</h3>
+                <div id="paymentOrderItems" class="order-items">
+                    <!-- Order items will be added here dynamically -->
+                </div>
+                <div class="order-total">
+                    <h3>Total: <span id="paymentTotal">MK.00</span></h3>
+                </div>
+            </div>
+            
+            <div class="payment-methods">
+                <h3>Select Payment Method</h3>
+                <div class="payment-options">
+                    <div class="payment-option" data-method="airtel">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Airtel Money</span>
+                    </div>
+                    <div class="payment-option" data-method="tnm">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>TNM Mpamba</span>
+                    </div>
+                    <div class="payment-option" data-method="bank">
+                        <i class="fas fa-university"></i>
+                        <span>Bank Transfer</span>
+                    </div>
+                    <div class="payment-option" data-method="cash">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Cash on Delivery</span>
+                    </div>
+                </div>
+                
+                <div id="paymentForms">
+                    <!-- Airtel Money Form -->
+                    <div class="payment-form" id="airtelForm" style="display: none;">
+                        <h4>Airtel Money Payment</h4>
+                        <div class="form-group">
+                            <label for="airtelPhone">Airtel Phone Number</label>
+                            <input type="tel" id="airtelPhone" placeholder="e.g., 0999123456">
+                        </div>
+                        <div class="form-group">
+                            <label for="airtelRecipient">Recipient Phone Number</label>
+                            <input type="tel" id="airtelRecipient" placeholder="e.g., 0999123456">
+                        </div>
+                        <div class="form-group">
+                            <label for="airtelPin">PIN</label>
+                            <input type="password" id="airtelPin" placeholder="Enter your PIN">
+                        </div>
+                        <p class="payment-instructions">You will receive a prompt on your phone to complete the payment.</p>
+                    </div>
+                    
+                    <!-- TNM Mpamba Form -->
+                    <div class="payment-form" id="tnmForm" style="display: none;">
+                        <h4>TNM Mpamba Payment</h4>
+                        <div class="form-group">
+                            <label for="tnmPhone">TNM Phone Number</label>
+                            <input type="tel" id="tnmPhone" placeholder="e.g., 0888123456">
+                        </div>
+                        <div class="form-group">
+                            <label for="tnmRecipient">Recipient Phone Number</label>
+                            <input type="tel" id="tnmRecipient" placeholder="e.g., 0888123456">
+                        </div>
+                        <div class="form-group">
+                            <label for="tnmPin">PIN</label>
+                            <input type="password" id="tnmPin" placeholder="Enter your PIN">
+                        </div>
+                        <p class="payment-instructions">You will receive a prompt on your phone to complete the payment.</p>
+                    </div>
+                    
+                    <!-- Bank Transfer Form -->
+                    <div class="payment-form" id="bankForm" style="display: none;">
+                        <h4>Bank Transfer</h4>
+                        <div class="bank-details">
+                            <p><strong>Bank:</strong> National Bank of Malawi</p>
+                            <p><strong>Account Name:</strong> TechStyle Hub</p>
+                            <p><strong>Account Number:</strong> 1234567890</p>
+                            <p><strong>Branch:</strong> Lilongwe Branch</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="bankReference">Transaction Reference</label>
+                            <input type="text" id="bankReference" placeholder="Enter bank reference number">
+                        </div>
+                        <p class="payment-instructions">Please transfer the amount to the account above and enter the transaction reference.</p>
+                    </div>
+                    
+                    <!-- Cash on Delivery Form -->
+                    <div class="payment-form" id="cashForm" style="display: none;">
+                        <h4>Cash on Delivery</h4>
+                        <p>No additional information required. You will pay in cash when your order is delivered.</p>
+                        <div class="form-group">
+                            <label for="deliveryAddress">Delivery Address</label>
+                            <textarea id="deliveryAddress" placeholder="Enter your full delivery address"></textarea>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <button id="completeProductsPaymentBtn" class="buy-btn">Complete Payment</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search Results Modal -->
+    <div id="searchModal" class="search-modal">
+        <div class="modal-content search-modal-content">
+            <span class="close-modal close-search-modal">&times;</span>
+            <h2>Search Results</h2>
+            <div class="search-results">
+                <!-- Search results will be displayed here -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- AI Assistant Icon -->
+    <a href="https://platform.openai.com/playground" class="ai-assistant-icon" target="_blank" title="Chat with AI Assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+
+    
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- WhatsApp Icon -->
+    <a href="https://wa.me/265992260985" class="whatsapp-icon" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+
+    <script defer src="script.js"></script>\r
+    
+</body>
+</html>

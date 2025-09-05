@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - TechStyle Hub</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Manage your TechStyle Hub profile. Update your personal information, view order history, manage wishlist, and customize account settings.">
+    <meta name="keywords" content="user profile, account settings, order history, wishlist, personal information, tech accessories, TechStyle Hub account, profile management, account security">
+    <meta name="author" content="TechStyle Hub">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#4A90E2">
+    
+    <!-- Open Graph Meta Tags for Social Media -->
+    <meta property="og:title" content="User Profile - TechStyle Hub">
+    <meta property="og:description" content="Manage your TechStyle Hub profile. Update your personal information, view order history, and customize account settings.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.techstylehub.com/profiles.html">
+    <meta property="og:image" content="https://www.techstylehub.com/logo.jpg">
+    <meta property="og:image:alt" content="TechStyle Hub User Profile">
+    <meta property="og:site_name" content="TechStyle Hub">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="User Profile - TechStyle Hub">
+    <meta name="twitter:description" content="Manage your TechStyle Hub profile. Update your personal information and customize account settings.">
+    <meta name="twitter:image" content="https://www.techstylehub.com/logo.jpg">
+    <meta name="twitter:image:alt" content="TechStyle Hub User Profile">
+    <meta name="twitter:site" content="@TechStyleHub">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.techstylehub.com/profiles.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="logo.jpg">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "User Profile - TechStyle Hub",
+      "description": "Manage your TechStyle Hub profile. Update your personal information, view order history, manage wishlist, and customize account settings.",
+      "url": "https://www.techstylehub.com/profiles.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechStyle Hub",
+        "url": "https://www.techstylehub.com",
+        "logo": "https://www.techstylehub.com/logo.jpg",
+        "description": "Where technology meets fashion. We provide innovative tech accessories that blend style with functionality."
+      }
+    }
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="logo.jpg" alt="TechStyle Hub Logo">
+        </div>
+        <div class="nav-content">
+            <!-- Search Icon -->
+            <button class="search-toggle" aria-label="Toggle search">
+                <i class="fas fa-search"></i>
+            </button>
+            <!-- Search Form -->
+            <form class="search-form">
+                <input type="text" class="search-input" placeholder="Search products, services, pages...">
+                <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
+            </form>
+            
+            <div class="nav-links">
+                <a href="main.html">Home</a>
+                <!-- Dropdown for auth link -->
+                <div class="auth-dropdown">
+                    <a href="register.html" id="authLink">Logout</a>
+                    <div class="dropdown-content">
+                        <a href="profiles.html">Profiles</a>                 
+                        <a href="register.html">Logout</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cart icon -->
+            <a href="#" id="cart-icon" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Profile Section -->
+    <section class="profile-section">
+        <div class="profile-container">
+            <h1>User Profile</h1>
+            <div class="profile-content">
+                <div class="profile-sidebar">
+                    <div class="profile-image">
+                        <img src="logo.jpg" alt="Profile Image">
+                    </div>
+                    <div class="profile-nav">
+                        <ul>
+                            <li><a href="#personal-info" class="active">Personal Information</a></li>
+                            <li><a href="#order-history">Order History</a></li>
+                            <li><a href="#wishlist">Wishlist</a></li>
+                            <li><a href="#settings">Settings</a></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="profile-main">
+                    <div id="personal-info" class="profile-tab active">
+                        <h2>Personal Information</h2>
+                        <form class="profile-form" id="profileForm">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" placeholder="Enter your first name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" placeholder="Enter your last name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <textarea id="address" placeholder="Enter your address"></textarea>
+                            </div>
+                            <button type="submit" class="profile-btn">Update Information</button>
+                        </form>
+                    </div>
+                    
+                    <div id="order-history" class="profile-tab">
+                        <h2>Order History</h2>
+                        <div class="order-history-content">
+                            <p>You haven't placed any orders yet.</p>
+                        </div>
+                    </div>
+                    
+                    <div id="wishlist" class="profile-tab">
+                        <h2>Wishlist</h2>
+                        <div class="wishlist-content">
+                            <p>Your wishlist is empty.</p>
+                        </div>
+                    </div>
+                    
+                    <div id="settings" class="profile-tab">
+                        <h2>Account Settings</h2>
+                        <div class="settings-content">
+                            <div class="setting-item">
+                                <h3>Change Password</h3>
+                                <form class="setting-form" id="changePasswordForm">
+                                    <div class="form-group">
+                                        <label for="currentPassword">Current Password</label>
+                                        <input type="password" id="currentPassword" placeholder="Enter current password">
+                                        <span class="toggle-password" onclick="togglePassword('currentPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="newPassword">New Password</label>
+                                        <input type="password" id="newPassword" placeholder="Enter new password">
+                                        <span class="toggle-password" onclick="togglePassword('newPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </span>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="confirmPassword">Confirm New Password</label>
+                                        <input type="password" id="confirmPassword" placeholder="Confirm new password">
+                                        <span class="toggle-password" onclick="togglePassword('confirmPassword')">
+                                            <i class="fas fa-eye"></i>
+                                        </span>
+                                    </div>
+                                    <button type="submit" class="profile-btn">Change Password</button>
+                                </form>
+                            </div>
+                            
+                            <div class="setting-item">
+                                <h3>Notification Preferences</h3>
+                                <div class="notification-settings">
+                                    <div class="notification-option">
+                                        <input type="checkbox" id="emailNotifications" checked>
+                                        <label for="emailNotifications">Email Notifications</label>
+                                    </div>
+                                    <div class="notification-option">
+                                        <input type="checkbox" id="smsNotifications">
+                                        <label for="smsNotifications">SMS Notifications</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="setting-item">
+                                <h3>Account Management</h3>
+                                <div class="account-management">
+                                    <p>Manage your account status and data:</p>
+                                    <div class="account-actions">
+                                        <button id="deactivateAccount" class="profile-btn warning-btn">Deactivate Account</button>
+                                        <button id="activateAccount" class="profile-btn success-btn" style="display: none;">Activate Account</button>
+                                        <button id="deleteAccount" class="profile-btn danger-btn">Delete Account</button>
+                                    </div>
+                                    <div class="account-status">
+                                        <p>Account Status: <span id="accountStatus">Active</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About TechStyle Hub</h4>
+                <p>Your premier destination for innovative tech accessories and fashion-forward designs. We combine cutting-edge technology with stylish aesthetics to create unique wearable solutions.</p>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="main.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li>Smart Device Integration</li>
+                    <li>Style Consultation</li>
+                    <li>Technical Support</li>
+                    <li>Warranty & Protection</li>
+                    <li>Custom Solutions</li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul class="contact-info">
+                    <li><i class="fas fa-map-marker-alt"></i> Area 25, Lilongwe, Malawi</li>
+                    <li><i class="fas fa-phone"></i> +265-992-260-985</li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:cupicsart@gmail.com">cupicsart@gmail.com</a></li>
+                    <li><i class="fas fa-clock"></i> Mon-Fri: 07:30 AM - 17:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 TechStyle Hub. All rights reserved. designed by <span>kondwani</span></p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- AI Assistant Icon -->
+    <a href="https://platform.openai.com/playground" class="ai-assistant-icon" target="_blank" title="Chat with AI Assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- WhatsApp Icon -->
+    <a href="https://wa.me/265992260985" class="whatsapp-icon" target="_blank" title="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- AI Assistant Icon -->
+    <a href="https://platform.openai.com/playground" class="ai-assistant-icon" target="_blank" title="Chat with AI Assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        // Profile page functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize tab switching functionality
+            const tabLinks = document.querySelectorAll('.profile-nav a');
+            const tabContents = document.querySelectorAll('.profile-tab');
+            
+            tabLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all tabs and links
+                    tabLinks.forEach(l => l.classList.remove('active'));
+                    tabContents.forEach(c => c.classList.remove('active'));
+                    
+                    // Add active class to clicked link
+                    this.classList.add('active');
+                    
+                    // Show corresponding tab content
+                    const target = this.getAttribute('href').substring(1);
+                    document.getElementById(target).classList.add('active');
+                });
+            });
+            
+            // Populate profile with user data
+            populateProfileData();
+            
+            // Handle profile form submission
+            const profileForm = document.getElementById('profileForm');
+            if (profileForm) {
+                profileForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    updateProfile();
+                });
+            }
+            
+            // Handle password change form submission
+            const changePasswordForm = document.getElementById('changePasswordForm');
+            if (changePasswordForm) {
+                changePasswordForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    changePassword();
+                });
+            }
+            
+            // Account management functionality
+            const deactivateBtn = document.getElementById('deactivateAccount');
+            const activateBtn = document.getElementById('activateAccount');
+            const deleteBtn = document.getElementById('deleteAccount');
+            const accountStatus = document.getElementById('accountStatus');
+            
+            // Check if account is already deactivated
+            const currentUser = checkUserSession();
+            if (currentUser && currentUser.status === 'deactivated') {
+                deactivateBtn.style.display = 'none';
+                activateBtn.style.display = 'inline-block';
+                accountStatus.textContent = 'Deactivated';
+                accountStatus.className = 'deactivated';
+            }
+            
+            // Deactivate account
+            if (deactivateBtn) {
+                deactivateBtn.addEventListener('click', function() {
+                    if (confirm('Are you sure you want to deactivate your account? You will not be able to access your account until you activate it again.')) {
+                        deactivateAccount();
+                    }
+                });
+            }
+            
+            // Activate account
+            if (activateBtn) {
+                activateBtn.addEventListener('click', function() {
+                    if (confirm('Are you sure you want to activate your account? You will regain access to all your account features.')) {
+                        activateAccount();
+                    }
+                });
+            }
+            
+            // Delete account
+            if (deleteBtn) {
+                deleteBtn.addEventListener('click', function() {
+                    if (confirm('Are you sure you want to delete your account? This action cannot be undone. All your data will be permanently removed.')) {
+                        deleteAccount();
+                    }
+                });
+            }
+        });
+        
+        // Function to populate profile with user data
+        function populateProfileData() {
+            const user = checkUserSession();
+            if (user) {
+                // Populate personal information form
+                if (document.getElementById('firstName')) {
+                    document.getElementById('firstName').value = user.firstName || '';
+                }
+                if (document.getElementById('lastName')) {
+                    document.getElementById('lastName').value = user.lastName || '';
+                }
+                if (document.getElementById('email')) {
+                    document.getElementById('email').value = user.email || '';
+                }
+                if (document.getElementById('phone')) {
+                    document.getElementById('phone').value = user.phone || '';
+                }
+                if (document.getElementById('address')) {
+                    document.getElementById('address').value = user.address || '';
+                }
+                
+                // Set the profile image alt text to user's name
+                const profileImage = document.querySelector('.profile-image img');
+                if (profileImage) {
+                    profileImage.alt = `${user.firstName} ${user.lastName}`;
+                }
+            } else {
+                // Redirect to login if not logged in
+                window.location.href = 'index.html';
+            }
+        }
+        
+        // Function to update profile
+        function updateProfile() {
+            const user = checkUserSession();
+            if (!user) {
+                showNotification('You must be logged in to update your profile', 'error');
+                return;
+            }
+            
+            // Get updated values
+            const firstName = document.getElementById('firstName').value;
+            const lastName = document.getElementById('lastName').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const address = document.getElementById('address').value;
+            
+            // Validation
+            if (!firstName || !lastName || !email) {
+                showNotification('Please fill in all required fields', 'error');
+                return;
+            }
+            
+            // Update user in localStorage
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            const userIndex = users.findIndex(u => u.email === user.email);
+            
+            if (userIndex !== -1) {
+                // Check if email is being changed and if it already exists
+                if (email !== user.email && users.some(u => u.email === email)) {
+                    showNotification('This email is already registered to another account', 'error');
+                    return;
+                }
+                
+                // Update user information
+                users[userIndex].firstName = firstName;
+                users[userIndex].lastName = lastName;
+                users[userIndex].email = email;
+                users[userIndex].phone = phone;
+                users[userIndex].address = address;
+                
+                // Save updated users array
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Update session
+                const updatedSession = {
+                    userId: users[userIndex].id,
+                    email: users[userIndex].email,
+                    firstName: users[userIndex].firstName,
+                    lastName: users[userIndex].lastName,
+                    phone: users[userIndex].phone,
+                    address: users[userIndex].address,
+                    status: users[userIndex].status || 'active',
+                    timestamp: new Date().getTime()
+                };
+                
+                // Update session storage
+                if (localStorage.getItem('userSession')) {
+                    localStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                if (sessionStorage.getItem('userSession')) {
+                    sessionStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                
+                // Update navigation with new name if it changed
+                updateNavigationAuthStatus();
+                
+                showNotification('Profile updated successfully!', 'success');
+            } else {
+                showNotification('User not found', 'error');
+            }
+        }
+        
+        // Function to change password
+        function changePassword() {
+            const user = checkUserSession();
+            if (!user) {
+                showNotification('You must be logged in to change your password', 'error');
+                return;
+            }
+            
+            // Get password values
+            const currentPassword = document.getElementById('currentPassword').value;
+            const newPassword = document.getElementById('newPassword').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+            // Validation
+            if (!currentPassword || !newPassword || !confirmPassword) {
+                showNotification('Please fill in all password fields', 'error');
+                return;
+            }
+            
+            if (newPassword !== confirmPassword) {
+                showNotification('New passwords do not match', 'error');
+                return;
+            }
+            
+            if (newPassword.length < 6) {
+                showNotification('New password must be at least 6 characters long', 'error');
+                return;
+            }
+            
+            // Check current password
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            const userIndex = users.findIndex(u => u.email === user.email);
+            
+            if (userIndex !== -1) {
+                if (users[userIndex].password !== currentPassword) {
+                    showNotification('Current password is incorrect', 'error');
+                    return;
+                }
+                
+                // Update password
+                users[userIndex].password = newPassword;
+                
+                // Save updated users array
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Update session
+                const updatedSession = {
+                    userId: users[userIndex].id,
+                    email: users[userIndex].email,
+                    firstName: users[userIndex].firstName,
+                    lastName: users[userIndex].lastName,
+                    phone: users[userIndex].phone,
+                    address: users[userIndex].address,
+                    status: users[userIndex].status || 'active',
+                    timestamp: new Date().getTime()
+                };
+                
+                // Update session storage
+                if (localStorage.getItem('userSession')) {
+                    localStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                if (sessionStorage.getItem('userSession')) {
+                    sessionStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                
+                // Clear password fields
+                document.getElementById('currentPassword').value = '';
+                document.getElementById('newPassword').value = '';
+                document.getElementById('confirmPassword').value = '';
+                
+                showNotification('Password changed successfully!', 'success');
+            } else {
+                showNotification('User not found', 'error');
+            }
+        }
+        
+        // Function to deactivate account
+        function deactivateAccount() {
+            const user = checkUserSession();
+            if (!user) {
+                showNotification('You must be logged in to deactivate your account', 'error');
+                return;
+            }
+            
+            // Update user status in localStorage
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            const userIndex = users.findIndex(u => u.email === user.email);
+            
+            if (userIndex !== -1) {
+                // Update user status
+                users[userIndex].status = 'deactivated';
+                
+                // Save updated users array
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Update session
+                const updatedSession = {
+                    userId: users[userIndex].id,
+                    email: users[userIndex].email,
+                    firstName: users[userIndex].firstName,
+                    lastName: users[userIndex].lastName,
+                    phone: users[userIndex].phone,
+                    address: users[userIndex].address,
+                    status: 'deactivated',
+                    timestamp: new Date().getTime()
+                };
+                
+                // Update session storage
+                if (localStorage.getItem('userSession')) {
+                    localStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                if (sessionStorage.getItem('userSession')) {
+                    sessionStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                
+                // Update UI
+                const deactivateBtn = document.getElementById('deactivateAccount');
+                const activateBtn = document.getElementById('activateAccount');
+                const accountStatus = document.getElementById('accountStatus');
+                
+                if (deactivateBtn) deactivateBtn.style.display = 'none';
+                if (activateBtn) activateBtn.style.display = 'inline-block';
+                if (accountStatus) {
+                    accountStatus.textContent = 'Deactivated';
+                    accountStatus.className = 'deactivated';
+                }
+                
+                showNotification('Your account has been deactivated successfully.', 'warning');
+            } else {
+                showNotification('User not found', 'error');
+            }
+        }
+        
+        // Function to activate account
+        function activateAccount() {
+            const user = checkUserSession();
+            if (!user) {
+                showNotification('You must be logged in to activate your account', 'error');
+                return;
+            }
+            
+            // Update user status in localStorage
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            const userIndex = users.findIndex(u => u.email === user.email);
+            
+            if (userIndex !== -1) {
+                // Update user status
+                users[userIndex].status = 'active';
+                
+                // Save updated users array
+                localStorage.setItem('users', JSON.stringify(users));
+                
+                // Update session
+                const updatedSession = {
+                    userId: users[userIndex].id,
+                    email: users[userIndex].email,
+                    firstName: users[userIndex].firstName,
+                    lastName: users[userIndex].lastName,
+                    phone: users[userIndex].phone,
+                    address: users[userIndex].address,
+                    status: 'active',
+                    timestamp: new Date().getTime()
+                };
+                
+                // Update session storage
+                if (localStorage.getItem('userSession')) {
+                    localStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                if (sessionStorage.getItem('userSession')) {
+                    sessionStorage.setItem('userSession', JSON.stringify(updatedSession));
+                }
+                
+                // Update UI
+                const deactivateBtn = document.getElementById('deactivateAccount');
+                const activateBtn = document.getElementById('activateAccount');
+                const accountStatus = document.getElementById('accountStatus');
+                
+                if (activateBtn) activateBtn.style.display = 'none';
+                if (deactivateBtn) deactivateBtn.style.display = 'inline-block';
+                if (accountStatus) {
+                    accountStatus.textContent = 'Active';
+                    accountStatus.className = 'active';
+                }
+                
+                showNotification('Your account has been activated successfully.', 'success');
+            } else {
+                showNotification('User not found', 'error');
+            }
+        }
+        
+        // Function to delete account
+        function deleteAccount() {
+            const user = checkUserSession();
+            if (!user) {
+                showNotification('You must be logged in to delete your account', 'error');
+                return;
+            }
+            
+            // Remove user from users array in localStorage
+            let users = JSON.parse(localStorage.getItem('users')) || [];
+            const updatedUsers = users.filter(u => u.email !== user.email);
+            
+            localStorage.setItem('users', JSON.stringify(updatedUsers));
+            
+            // Remove current user session
+            sessionStorage.removeItem('userSession');
+            localStorage.removeItem('userSession');
+            
+            // Show notification and redirect
+            showNotification('Your account has been deleted successfully.', 'success');
+            
+            // Redirect to index page after a short delay
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 2000);
+        }
+        
+        // Function to toggle password visibility
+        function togglePassword(fieldId) {
+            const passwordField = document.getElementById(fieldId);
+            const toggleIcon = passwordField.nextElementSibling.querySelector('i');
+            
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                toggleIcon.classList.remove('fa-eye');
+                toggleIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordField.type = 'password';
+                toggleIcon.classList.remove('fa-eye-slash');
+                toggleIcon.classList.add('fa-eye');
+            }
+        }
+    </script>
+</body>
+</html>
